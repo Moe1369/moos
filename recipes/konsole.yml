@@ -1,0 +1,13 @@
+---
+name: konsole
+description: Console build
+base-image: ghcr.io/ublue-os/bazzite:deck
+image-version: 45
+modules:
+  - type: default-flatpaks
+    configurations:
+      - notify: false
+        scope: system
+        repo:
+          title: Flathub (system)
+  - type: signing
