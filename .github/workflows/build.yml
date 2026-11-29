@@ -29,7 +29,6 @@ jobs:
           # !! Add your recipes here
           - workstation.yml
           - server.yml
-          - konsole.yml
     steps:
       # the build is fully handled by the reusable github action
       - name: Build Custom Image
