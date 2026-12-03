@@ -36,10 +36,6 @@ modules:
   - type: bling
     install:
        - 1password
-  - type: systemd
-    user:
-      enabled:
-        - app-dev.lizardbyte.app.Sunshine.service
   - type: default-flatpaks
     configurations:
       - notify: false
