@@ -17,11 +17,10 @@ modules:
       copr:
         enable:
           - atim/starship
-          - lizardbyte/beta
     install:
       packages:
         - brave-browser
-        - Sunshine
+        - nss-tools
         - fastfetch
         - zsh
         - zsh-autosuggestions
