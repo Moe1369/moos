@@ -20,7 +20,7 @@ modules:
     install:
       packages:
         - brave-browser
-        - nss-tools
+        - openssl3-libs
         - fastfetch
         - zsh
         - zsh-autosuggestions
