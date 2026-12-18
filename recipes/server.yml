@@ -3,6 +3,13 @@ description: Opiniated Server Image
 base-image: ghcr.io/ublue-os/ucore
 image-version: stable
 modules:
+  - type: files
+    files:
+      - source: system
+        destination: /
+  - type: script
+    scripts:
+      - install-k3s.sh
   - type: dnf
     repos:
       copr:
@@ -22,13 +29,6 @@ modules:
     remove:
       packages:
         - zincati
-  - type: files
-    files:
-      - source: system
-        destination: /
-  - type: script
-    scripts:
-      - install-k3s.sh
   - type: systemd
     system:
       enabled:
