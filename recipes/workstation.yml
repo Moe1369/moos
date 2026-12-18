@@ -6,8 +6,10 @@ image-version: 45
 modules:
   - type: files
     files:
-      - source: system/etc/
-        destination: /etc/
+      - source: system/etc/profile.d
+        destination: /etc/profile.d
+      - source: system/etc/udev
+        destination: /etc/udev
   - type: dnf
     repos:
       files: 
