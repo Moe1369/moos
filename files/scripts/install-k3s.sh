@@ -18,6 +18,6 @@ curl -sfL https://get.k3s.io | \
   INSTALL_K3S_VERSION="$K3S_VERSION" \
   INSTALL_K3S_BIN_DIR=/usr/bin \
   INSTALL_K3S_SYSTEMD_DIR=/usr/lib/systemd/system \
-  INSTALL_K3S_SKIP_START=true \
+  INSTALL_K3S_SKIP_ENABLE=true \
   INSTALL_K3S_SKIP_SELINUX_RPM=true \
   sh -s - server
