@@ -5,10 +5,6 @@ image-version: stable
 modules:
   - type: dnf
     repos:
-      keys:
-         - https://rpm.rancher.io/public.key
-      files:
-         - https://rpm.rancher.io/k3s/stable/common/coreos/noarch.repo
       copr:
         enable:
           - atim/starship
@@ -23,7 +19,6 @@ modules:
         - htop
         - borgbackup
         - borgmatic
-        - k3s-selinux
     remove:
       packages:
         - zincati
