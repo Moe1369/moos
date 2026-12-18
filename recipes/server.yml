@@ -22,6 +22,17 @@ modules:
     remove:
       packages:
         - zincati
+  - type: files
+    files:
+      - source: system
+        destination: /
+  - type: script
+    scripts:
+      - install-k3s.sh
+  - type: systemd
+    system:
+      enabled:
+        - k3s.service
   - type: signing
   - type: kargs
     kargs:
