@@ -36,4 +36,4 @@ modules:
   - type: signing
   - type: kargs
     kargs:
-       - i915.enable_guc=2
+       - i915.enable_guc=3
