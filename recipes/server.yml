@@ -19,6 +19,7 @@ modules:
         - htop
         - borgbackup
         - borgmatic
+        - k3s-selinux
     remove:
       packages:
         - zincati
