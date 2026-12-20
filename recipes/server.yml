@@ -33,6 +33,9 @@ modules:
     system:
       enabled:
         - k3s.service
+        - bootc-fetch-apply-updates.timer
+      disabled:
+        - rpm-ostreed-automatic.timer
   - type: signing
   - type: kargs
     kargs:
